@@ -29,6 +29,7 @@ Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and las
 Self-hosted VPN servers and one-command installers.
 
 - [wg-easy](https://github.com/wg-easy/wg-easy) ![](https://shvyac.github.io/b/wg-easy/wg-easy.svg) - WireGuard VPN with a web admin UI, easiest to run in Docker.
+- [wireguard-install](https://github.com/angristan/wireguard-install) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/angristan/wireguard-install.svg) - WireGuard VPN server installer for Linux with simple client management.
 - [openvpn-install](https://github.com/Nyr/openvpn-install) ![](https://shvyac.github.io/b/Nyr/openvpn-install.svg) - OpenVPN road-warrior installer for major Linux distributions.
 - [openvpn-install](https://github.com/angristan/openvpn-install) ![](https://shvyac.github.io/b/angristan/openvpn-install.svg) - OpenVPN server installer with a hardened default configuration.
 - [setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) ![](https://shvyac.github.io/b/hwdsl2/setup-ipsec-vpn.svg) - IPsec/L2TP, Cisco IPsec and IKEv2 server in minutes, with client management scripts.
@@ -54,9 +55,11 @@ Identity-aware overlay networks and remote access built on WireGuard and similar
 - [tailscale](https://github.com/tailscale/tailscale) ![](https://shvyac.github.io/b/tailscale/tailscale.svg) - WireGuard-based mesh VPN with SSO and 2FA; the client is open source.
 - [headscale](https://github.com/juanfont/headscale) ![](https://shvyac.github.io/b/juanfont/headscale.svg) - Open-source, self-hosted implementation of the Tailscale control server.
 - [netbird](https://github.com/netbirdio/netbird) ![](https://shvyac.github.io/b/netbirdio/netbird.svg) - Zero-trust peer-to-peer network on WireGuard with a management plane.
+- [netmaker](https://github.com/gravitl/netmaker) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/gravitl/netmaker.svg) - WireGuard-powered zero-trust networking platform for virtual networks across clouds, devices and infrastructure.
 - [firezone](https://github.com/firezone/firezone) ![](https://shvyac.github.io/b/firezone/firezone.svg) - WireGuard-based remote access with identity-based policies.
 - [pangolin](https://github.com/fosrl/pangolin) ![](https://shvyac.github.io/b/fosrl/pangolin.svg) - Self-hosted reverse proxy and VPN replacement with identity-aware access.
-- [ZeroTierOne](https://github.com/zerotier/ZeroTierOne) ![](https://shvyac.github.io/b/zerotier/ZeroTierOne.svg) - Virtual Ethernet switch for the planet: SD-WAN and peer-to-peer virtual LANs.
+- [ZeroTierOne](https://github.com/zerotier/ZeroTierOne) ![](https://shvyac.github.io/b/zerotier/ZeroTierOne.svg) - Smart Ethernet switch for Earth: SD-WAN and peer-to-peer virtual LANs.
+- [nebula](https://github.com/slackhq/nebula) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/slackhq/nebula.svg) - Scalable overlay networking tool focused on performance, simplicity and security.
 
 ## Router & Firewall OS
 
@@ -67,6 +70,7 @@ Open-source operating systems and distributions for routers, gateways and firewa
 - [packages](https://github.com/openwrt/packages) ![](https://shvyac.github.io/b/openwrt/packages.svg) - Community-maintained package feed for OpenWrt.
 - [core](https://github.com/opnsense/core) ![](https://shvyac.github.io/b/opnsense/core.svg) - OPNsense firewall and routing platform: GUI, API and backend.
 - [plugins](https://github.com/opnsense/plugins) ![](https://shvyac.github.io/b/opnsense/plugins.svg) - Plugin collection for OPNsense.
+- [pfsense](https://github.com/pfsense/pfsense) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/pfsense/pfsense.svg) - Open-source firewall and router platform based on FreeBSD (main repository).
 - [vyos-build](https://github.com/vyos/vyos-build) ![](https://shvyac.github.io/b/vyos/vyos-build.svg) - Image build scripts for VyOS, a router OS configured from a CLI.
 - [istoreos](https://github.com/istoreos/istoreos) ![](https://shvyac.github.io/b/istoreos/istoreos.svg) - OpenWrt-based router and NAS system with an easy UI.
 - [OpenClash](https://github.com/vernesong/OpenClash) ![](https://shvyac.github.io/b/vernesong/OpenClash.svg) - Clash client for OpenWrt, managed from LuCI.
@@ -111,6 +115,7 @@ IDS/IPS engines and network security monitoring (NSM) platforms.
 - [maltrail](https://github.com/stamparm/maltrail) ![](https://shvyac.github.io/b/stamparm/maltrail.svg) - Malicious traffic detection system using public blocklists.
 - [arkime](https://github.com/arkime/arkime) ![](https://shvyac.github.io/b/arkime/arkime.svg) - Large-scale full packet capture, indexing and search.
 - [tpotce](https://github.com/telekom-security/tpotce) ![](https://shvyac.github.io/b/telekom-security/tpotce.svg) - T-Pot: all-in-one multi-honeypot platform.
+- [securityonion](https://github.com/Security-Onion-Solutions/securityonion) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Security-Onion-Solutions/securityonion.svg) - Free and open platform for threat hunting, network security monitoring and log management, bundling Suricata and Zeek.
 
 ## Packet Capture & Traffic Analysis
 
@@ -141,6 +146,7 @@ Know what is on the network and keep DNS under control.
 
 - [zabbix](https://github.com/zabbix/zabbix) ![](https://shvyac.github.io/b/zabbix/zabbix.svg) - Enterprise monitoring for networks, servers and applications.
 - [librenms](https://github.com/librenms/librenms) ![](https://shvyac.github.io/b/librenms/librenms.svg) - SNMP-based network monitoring system with auto-discovery.
+- [ntopng](https://github.com/ntop/ntopng) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/ntop/ntopng.svg) - Web-based traffic and cybersecurity network traffic monitoring (NetFlow, sFlow, eBPF).
 - [NetAlertX](https://github.com/netalertx/NetAlertX) ![](https://shvyac.github.io/b/netalertx/NetAlertX.svg) - Network device discovery and change alerts.
 - [WatchYourLAN](https://github.com/aceberg/WatchYourLAN) ![](https://shvyac.github.io/b/aceberg/WatchYourLAN.svg) - Lightweight LAN IP scanner with notifications and history.
 - [NETworkManager](https://github.com/BornToBeRoot/NETworkManager) ![](https://shvyac.github.io/b/BornToBeRoot/NETworkManager.svg) - Windows tool for managing networks and troubleshooting.

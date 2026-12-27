@@ -29,6 +29,7 @@
 自前で運用する VPN サーバーと、ワンコマンドの構築スクリプト。
 
 - [wg-easy](https://github.com/wg-easy/wg-easy) ![](https://shvyac.github.io/b/wg-easy/wg-easy.svg) - WireGuard VPN を Web 管理画面付きで動かす。Docker で手軽に導入できる。
+- [wireguard-install](https://github.com/angristan/wireguard-install) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/angristan/wireguard-install.svg) - WireGuard サーバーを Linux に簡単に構築するインストーラー。クライアント管理付き。
 - [openvpn-install](https://github.com/Nyr/openvpn-install) ![](https://shvyac.github.io/b/Nyr/openvpn-install.svg) - 主要な Linux ディストリビューション向けの OpenVPN サーバー構築スクリプト。
 - [openvpn-install](https://github.com/angristan/openvpn-install) ![](https://shvyac.github.io/b/angristan/openvpn-install.svg) - 安全寄りの既定設定で OpenVPN サーバーを構築するスクリプト。
 - [setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) ![](https://shvyac.github.io/b/hwdsl2/setup-ipsec-vpn.svg) - IPsec/L2TP・Cisco IPsec・IKEv2 サーバーを数分で構築。クライアント管理スクリプト付き。
@@ -54,9 +55,11 @@ WireGuard などを使う、ID 連携型のオーバーレイネットワーク�
 - [tailscale](https://github.com/tailscale/tailscale) ![](https://shvyac.github.io/b/tailscale/tailscale.svg) - WireGuard ベースのメッシュ VPN。SSO・2FA 対応で、クライアントはオープンソース。
 - [headscale](https://github.com/juanfont/headscale) ![](https://shvyac.github.io/b/juanfont/headscale.svg) - Tailscale コントロールサーバーのオープンソース・セルフホスト実装。
 - [netbird](https://github.com/netbirdio/netbird) ![](https://shvyac.github.io/b/netbirdio/netbird.svg) - WireGuard 上のゼロトラスト P2P ネットワーク。管理プレーン付き。
+- [netmaker](https://github.com/gravitl/netmaker) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/gravitl/netmaker.svg) - WireGuard ベースのゼロトラスト・ネットワーキング基盤。クラウドやデバイスをまたぐ仮想ネットワークを構築。
 - [firezone](https://github.com/firezone/firezone) ![](https://shvyac.github.io/b/firezone/firezone.svg) - WireGuard ベースのリモートアクセス。ID ベースのポリシー制御。
 - [pangolin](https://github.com/fosrl/pangolin) ![](https://shvyac.github.io/b/fosrl/pangolin.svg) - ID 連携のアクセス制御を持つセルフホスト型リバースプロキシ兼 VPN 代替。
-- [ZeroTierOne](https://github.com/zerotier/ZeroTierOne) ![](https://shvyac.github.io/b/zerotier/ZeroTierOne.svg) - 地球規模の仮想イーサネットスイッチ。SD-WAN と P2P の仮想 LAN。
+- [ZeroTierOne](https://github.com/zerotier/ZeroTierOne) ![](https://shvyac.github.io/b/zerotier/ZeroTierOne.svg) - 地球規模のスマート・イーサネットスイッチ。SD-WAN と P2P の仮想 LAN。
+- [nebula](https://github.com/slackhq/nebula) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/slackhq/nebula.svg) - 性能・シンプルさ・安全性を重視したスケーラブルなオーバーレイネットワーク。
 
 ## ルーター・ファイアウォール OS
 
@@ -67,6 +70,7 @@ WireGuard などを使う、ID 連携型のオーバーレイネットワーク�
 - [packages](https://github.com/openwrt/packages) ![](https://shvyac.github.io/b/openwrt/packages.svg) - コミュニティが保守する OpenWrt のパッケージフィード。
 - [core](https://github.com/opnsense/core) ![](https://shvyac.github.io/b/opnsense/core.svg) - OPNsense(FreeBSD ベースのファイアウォール/ルーティング基盤)の GUI・API・バックエンド。
 - [plugins](https://github.com/opnsense/plugins) ![](https://shvyac.github.io/b/opnsense/plugins.svg) - OPNsense のプラグイン集。
+- [pfsense](https://github.com/pfsense/pfsense) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/pfsense/pfsense.svg) - FreeBSD ベースのオープンソース・ファイアウォール/ルーター基盤(メインリポジトリ)。
 - [vyos-build](https://github.com/vyos/vyos-build) ![](https://shvyac.github.io/b/vyos/vyos-build.svg) - CLI で設定するルーター OS VyOS のイメージビルドスクリプト。
 - [istoreos](https://github.com/istoreos/istoreos) ![](https://shvyac.github.io/b/istoreos/istoreos.svg) - OpenWrt ベースのルーター兼 NAS システム。分かりやすい UI を備える。
 - [OpenClash](https://github.com/vernesong/OpenClash) ![](https://shvyac.github.io/b/vernesong/OpenClash.svg) - OpenWrt 向けの Clash クライアント(LuCI から管理)。
@@ -111,6 +115,7 @@ IDS/IPS エンジンとネットワークセキュリティ監視(NSM)基盤。
 - [maltrail](https://github.com/stamparm/maltrail) ![](https://shvyac.github.io/b/stamparm/maltrail.svg) - 公開ブロックリストを使う不正トラフィック検知システム。
 - [arkime](https://github.com/arkime/arkime) ![](https://shvyac.github.io/b/arkime/arkime.svg) - 大規模なフルパケットキャプチャ・インデックス・検索システム。
 - [tpotce](https://github.com/telekom-security/tpotce) ![](https://shvyac.github.io/b/telekom-security/tpotce.svg) - T-Pot。複数のハニーポットをまとめた統合プラットフォーム。
+- [securityonion](https://github.com/Security-Onion-Solutions/securityonion) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Security-Onion-Solutions/securityonion.svg) - 脅威ハンティング・ネットワークセキュリティ監視・ログ管理のためのオープンなプラットフォーム。Suricata・Zeek を同梱。
 
 ## パケットキャプチャ・通信解析
 
@@ -141,6 +146,7 @@ IDS/IPS エンジンとネットワークセキュリティ監視(NSM)基盤。
 
 - [zabbix](https://github.com/zabbix/zabbix) ![](https://shvyac.github.io/b/zabbix/zabbix.svg) - ネットワーク・サーバー・アプリを監視するエンタープライズ向けツール。
 - [librenms](https://github.com/librenms/librenms) ![](https://shvyac.github.io/b/librenms/librenms.svg) - 自動検出を備えた SNMP ベースのネットワーク監視システム。
+- [ntopng](https://github.com/ntop/ntopng) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/ntop/ntopng.svg) - Web ベースの通信量・セキュリティ監視ツール(NetFlow・sFlow・eBPF 対応)。
 - [NetAlertX](https://github.com/netalertx/NetAlertX) ![](https://shvyac.github.io/b/netalertx/NetAlertX.svg) - ネットワーク機器の検出と変化の通知。
 - [WatchYourLAN](https://github.com/aceberg/WatchYourLAN) ![](https://shvyac.github.io/b/aceberg/WatchYourLAN.svg) - 通知と履歴を備えた軽量な LAN の IP スキャナー。
 - [NETworkManager](https://github.com/BornToBeRoot/NETworkManager) ![](https://shvyac.github.io/b/BornToBeRoot/NETworkManager.svg) - ネットワーク管理とトラブルシューティング用の Windows ツール。
